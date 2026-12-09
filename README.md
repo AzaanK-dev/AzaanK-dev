@@ -13,7 +13,7 @@
 
 ## `whoami`
 
-I'm a **Software Engineering undergraduate** at UBIT, University of Karachi — currently a **Backend AI Engineer Intern at Flyrank AI**, and previously a **Frontend Developer at Naxasware**, where I turned raw designs into production-ready interfaces. I build with React and Next.js, and I'm leveling up into backend systems and AI-integrated engineering — one project at a time, one bug at a time. 🚀
+I'm a **Software Engineering undergraduate** at UBIT, University of Karachi — and a **Full Stack Developer who is actively looking for an oppurtunity to grow & contrbute to industry-oriented projects**. I previously a **Frontend Developer at Naxasware**, where I turned raw designs into production-ready interfaces for 3 of their most viable products. I build with React and Next.js, and I'm leveling up into backend systems and AI-integrated engineering — one project at a time, one bug at a time. 🚀
 
 I don't just write code — I obsess over **why** it works, **how** it scales, and **what** it feels like to use.
 
