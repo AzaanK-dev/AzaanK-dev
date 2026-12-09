@@ -5,7 +5,7 @@
 <br/>
 
 <!-- Animated typing subline -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=7C3AED,0891B2&center=true&vCenter=true&width=650&lines=I+turn+ideas+into+interfaces;Building+AI-integrated+backend+systems;Currently%3A+Backend+AI+Engineer+Intern+%40+Flyrank" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=7C3AED,0891B2&center=true&vCenter=true&width=650&lines=I+turn+ideas+into+interfaces;Work+with+Next.js+React+Node+Typesript+SQL+MongoDB+more" alt="Typing SVG" />
 
 </div>
 
